@@ -1,0 +1,1 @@
+esto no es un virus es un archivo bat q te lleva ah paginas de seguridad y osint
